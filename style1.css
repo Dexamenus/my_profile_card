@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('bg.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #f0f2f5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0; 
+}
+
+.card {
+    width: 320px;
+    background-color: rgba(0, 0, 0, 0.7);
+    text-align: center;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+    padding: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    color: #e0e0e0;
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 3px solid #6a1b9a;
+    box-shadow: 0 0 15px rgba(106, 27, 154, 0.7);
+}
+
+.card h1 {
+    font-size: 1.5em;
+    margin-bottom: 5px;
+    color: #ffffff;
+}
+
+.role {
+    color: #bbbbbb;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.btn {
+    display: block;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    padding: 10px 15px;
+    margin: 0 0 10px 0;
+}
+
+.btn-primary {
+    background-color: #6a1b9a;
+}
+
+.btn-secondary {
+    background-color: #424242;
+}
+
+.btn:hover {
+    background-color: #8e24aa;
+    transform: translateY(-2px);
+}
+
+.btn-secondary:hover {
+    background-color: #616161;
+}
+
+#contact-card .role {
+    margin-bottom: 25px;
+}
+
+.social-links {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.social-links li {
+    margin-bottom: 12px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.social-btn:hover {
+    transform: translateY(-2px);
+}
+
+.social-btn i {
+    font-size: 1.6em;
+    width: 40px;
+    text-align: left;
+}
+
+.social-btn span {
+    font-weight: 500;
+}
+
+.social-btn.whatsapp:hover { background-color: #25D366; }
+.social-btn.instagram:hover { background-color: #C13584; }
+.social-btn.facebook:hover { background-color: #1877F2; }
+.social-btn.linkedin:hover { background-color: #0A66C2; }
+
+.back-btn {
+    margin-top: 20px;
+}
